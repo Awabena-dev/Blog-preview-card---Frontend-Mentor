@@ -1,0 +1,140 @@
+/* font reglure */
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+
+/* Geanarl */
+
+
+/* Vars */
+:root {
+    /* color */
+    --yellow: #F4D04E;
+    --gray-500: #6B6B6B;
+    --gray-950: #111111;
+    --white: #fff;
+
+    /* text */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Figtree", sans-serif;
+    text-decoration: none;
+    list-style: none;
+    line-height: 150%;
+}
+
+
+
+/* preset */
+.text-preset-1 {
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.text-preset-2 {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.text-preset-3 {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.text-preset-3-bold {
+    font-size: 14px;
+    font-weight: 800;
+}
+
+body{
+    background-color: var(--yellow);
+}
+
+/* style */
+.card-container{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.card{
+    width: 384px;
+    box-shadow: 8px 8px 0 black;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    border: 1px solid var(--gray-950);
+    border-radius: 20px;
+    background-color: var(--white);
+}
+
+.card .cover{
+    border-radius: 10px;
+}
+
+.card .catgory{
+    padding: 12px 4px;
+    background-color: var(--yellow);
+    color: var(--gray-950);
+    border-radius: 4px;
+    max-width: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card .content{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.card .date{
+    color: var(--gray-950);
+}
+.card p{
+    color: var(--gray-500);
+}
+
+.card .avatar{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.avatar img{
+    width: 32px;
+    height: 32px;
+}
+.avatar h3{
+    color: var(--gray-950);
+}
+.card .title{
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+}
+.card .title:hover , .card .title:focus , .card .title:active{
+    color: var(--yellow);
+}
+
+.attribution{
+    text-align: center;
+}
+
+/* responsive 375px mobile */
+@media (max-width: 375px) {
+    .card-container{
+        padding: 0 24px;
+    }
+    .card{
+        width: 100%;
+    }
+    .text-preset-1{
+        font-size: 20px;
+    }
+    .text-preset-2{
+        font-size: 12px;
+    }
+}
